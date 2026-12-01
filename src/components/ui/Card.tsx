@@ -1,0 +1,2 @@
+import type { HTMLAttributes, ReactNode } from 'react'
+export function Card({ title, children, className = '', ...props }: HTMLAttributes<HTMLElement> & { title?: ReactNode; children: ReactNode }) { return <section className={`ui-card ${className}`} {...props}>{title && <header className="ui-card__header"><h2 className="ui-card__title">{title}</h2></header>}<div className="ui-card__body">{children}</div></section> }
